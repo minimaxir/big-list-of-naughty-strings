@@ -13,7 +13,7 @@ def naughty_strings(filepath=FILEPATH):
 
     Code is a simple port of what is already in the /scripts directory
 
-    :param filepath: Optional filepath the the blns.txt file
+    :param filepath: Optional filepath to the blns.txt file
     :returns: The list of naughty strings
     """
 
